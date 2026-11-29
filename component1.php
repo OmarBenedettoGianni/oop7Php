@@ -1,3 +1,5 @@
 <?php
 
-abstract class Attack
+abstract class Attack{
+    abstract public function attack();
+}
